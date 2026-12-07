@@ -2,6 +2,10 @@
 
 # Laravel Go Instantly
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-instantly?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-instantly/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-instantly/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-instantly/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-instantly?style=flat-square)](LICENSE.md)
+
 [Instantly.ai](https://developer.instantly.ai) API v1 client for [Laravel for Go](https://go.laravel.com): campaigns, leads, sending accounts and warmup, campaign analytics and the blocklist.
 
 Go port of [jeffersongoncalves/laravel-instantly](https://github.com/jeffersongoncalves/laravel-instantly).
